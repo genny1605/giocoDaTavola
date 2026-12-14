@@ -123,6 +123,26 @@ namespace giocoDaTavola.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_1q4agc1q4agc1q4a {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_1q4agc1q4agc1q4a", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_ulpwc9ulpwc9ulpw {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_ulpwc9ulpwc9ulpw", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap gioco_dell_oca {
             get {
                 object obj = ResourceManager.GetObject("gioco dell\'oca", resourceCulture);

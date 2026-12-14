@@ -44,7 +44,7 @@
             this.btn_dado.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
             this.btn_dado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_dado.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.btn_dado.Location = new System.Drawing.Point(887, 385);
+            this.btn_dado.Location = new System.Drawing.Point(872, 385);
             this.btn_dado.Name = "btn_dado";
             this.btn_dado.Size = new System.Drawing.Size(115, 41);
             this.btn_dado.TabIndex = 2;
@@ -54,18 +54,18 @@
             // pictureBox4
             // 
             this.pictureBox4.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox4.Image = global::giocoDaTavola.Properties.Resources.PEDINA2;
-            this.pictureBox4.Location = new System.Drawing.Point(28, 338);
+            this.pictureBox4.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_1q4agc1q4agc1q4a;
+            this.pictureBox4.Location = new System.Drawing.Point(34, 341);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(149, 95);
+            this.pictureBox4.Size = new System.Drawing.Size(104, 85);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox4.TabIndex = 4;
             this.pictureBox4.TabStop = false;
             // 
             // pictureBox3
             // 
-            this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.PEDINA1;
-            this.pictureBox3.Location = new System.Drawing.Point(49, 255);
+            this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_ulpwc9ulpwc9ulpw;
+            this.pictureBox3.Location = new System.Drawing.Point(38, 258);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(100, 77);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -75,7 +75,7 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = global::giocoDaTavola.Properties.Resources.dado6;
-            this.pictureBox2.Location = new System.Drawing.Point(887, 281);
+            this.pictureBox2.Location = new System.Drawing.Point(872, 279);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(100, 87);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;

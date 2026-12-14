@@ -107,5 +107,11 @@
   <ItemGroup>
     <None Include="Resources\PEDINA2.jpeg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_1q4agc1q4agc1q4a.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_ulpwc9ulpwc9ulpw.jpeg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
