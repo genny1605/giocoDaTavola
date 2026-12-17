@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.btn_dado = new System.Windows.Forms.Button();
+            this.lbl_turno = new System.Windows.Forms.Label();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
@@ -44,28 +45,39 @@
             this.btn_dado.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
             this.btn_dado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_dado.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.btn_dado.Location = new System.Drawing.Point(872, 385);
+            this.btn_dado.Location = new System.Drawing.Point(810, 385);
             this.btn_dado.Name = "btn_dado";
             this.btn_dado.Size = new System.Drawing.Size(115, 41);
             this.btn_dado.TabIndex = 2;
             this.btn_dado.Text = "LANCIA IL DADO";
             this.btn_dado.UseVisualStyleBackColor = false;
+            this.btn_dado.Click += new System.EventHandler(this.btn_dado_Click);
+            // 
+            // lbl_turno
+            // 
+            this.lbl_turno.AutoSize = true;
+            this.lbl_turno.Location = new System.Drawing.Point(948, 400);
+            this.lbl_turno.Name = "lbl_turno";
+            this.lbl_turno.Size = new System.Drawing.Size(54, 13);
+            this.lbl_turno.TabIndex = 6;
+            this.lbl_turno.Text = "giocatore:";
             // 
             // pictureBox4
             // 
             this.pictureBox4.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox4.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_1q4agc1q4agc1q4a;
-            this.pictureBox4.Location = new System.Drawing.Point(34, 341);
+            this.pictureBox4.Location = new System.Drawing.Point(234, 34);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(104, 85);
+            this.pictureBox4.Size = new System.Drawing.Size(71, 57);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox4.TabIndex = 4;
             this.pictureBox4.TabStop = false;
             // 
             // pictureBox3
             // 
+            this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_ulpwc9ulpwc9ulpw;
-            this.pictureBox3.Location = new System.Drawing.Point(38, 258);
+            this.pictureBox3.Location = new System.Drawing.Point(3, 103);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(100, 77);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -75,7 +87,7 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = global::giocoDaTavola.Properties.Resources.dado6;
-            this.pictureBox2.Location = new System.Drawing.Point(872, 279);
+            this.pictureBox2.Location = new System.Drawing.Point(861, 277);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(100, 87);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -84,8 +96,8 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::giocoDaTavola.Properties.Resources.gioco_dell_oca;
-            this.pictureBox1.Location = new System.Drawing.Point(3, -3);
+            this.pictureBox1.Image = global::giocoDaTavola.Properties.Resources.tabellone;
+            this.pictureBox1.Location = new System.Drawing.Point(3, 0);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(801, 450);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -96,7 +108,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1016, 450);
+            this.ClientSize = new System.Drawing.Size(1061, 450);
+            this.Controls.Add(this.lbl_turno);
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.btn_dado);
@@ -109,6 +122,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -119,6 +133,7 @@
         private System.Windows.Forms.Button btn_dado;
         private System.Windows.Forms.PictureBox pictureBox3;
         private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.Label lbl_turno;
     }
 }
 

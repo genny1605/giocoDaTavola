@@ -113,5 +113,8 @@
   <ItemGroup>
     <None Include="Resources\Gemini_Generated_Image_ulpwc9ulpwc9ulpw.jpeg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tabellone.jpeg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
