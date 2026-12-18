@@ -66,7 +66,7 @@
             // 
             this.pictureBox4.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox4.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_1q4agc1q4agc1q4a;
-            this.pictureBox4.Location = new System.Drawing.Point(234, 34);
+            this.pictureBox4.Location = new System.Drawing.Point(501, 307);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(71, 57);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -77,7 +77,7 @@
             // 
             this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox3.Image = global::giocoDaTavola.Properties.Resources.Gemini_Generated_Image_ulpwc9ulpwc9ulpw;
-            this.pictureBox3.Location = new System.Drawing.Point(3, 103);
+            this.pictureBox3.Location = new System.Drawing.Point(810, 0);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(100, 77);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
